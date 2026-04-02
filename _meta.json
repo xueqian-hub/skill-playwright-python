@@ -1,0 +1,6 @@
+{
+	"slug": "skill-playwright-python",
+	"version": "1.1.0",
+	"runtime": "python",
+	"entry": "scripts/playwright_stealth.py"
+}
